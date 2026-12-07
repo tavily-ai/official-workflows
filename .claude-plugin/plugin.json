@@ -1,7 +1,7 @@
 {
   "name": "tavily-workflows",
   "version": "0.1.0",
-  "description": "Finished deliverables from the web using Tavily: literature reviews, market reports, competitor analyses, diligence memos, qualified lead lists, and meeting briefs.",
+  "description": "End-to-end agentic workflows using Tavily: literature reviews, market reports, competitor analyses, diligence memos, qualified lead lists, and meeting briefs.",
   "author": {
     "name": "Tavily Team",
     "email": "tavily-integrations@nebius.com",
@@ -13,6 +13,8 @@
   "repository": "https://github.com/tavily-ai/official-workflows",
   "license": "MIT",
   "keywords": [
+    "tavily",
+    "workflows",
     "research",
     "market-research",
     "competitor-analysis",
