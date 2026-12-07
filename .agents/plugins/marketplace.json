@@ -1,0 +1,9 @@
+{
+  "name": "tavily-workflows",
+  "plugins": [
+    {
+      "name": "tavily-workflows",
+      "source": { "source": "local", "path": "./" }
+    }
+  ]
+}
