@@ -1,0 +1,56 @@
+{
+  "name": "@tavily/opencode-workflows-plugin",
+  "version": "0.1.0",
+  "description": "Tavily Workflows plugin for OpenCode — literature reviews, market reports, competitor analyses, diligence memos, qualified lead lists, and meeting briefs",
+  "type": "module",
+  "main": "index.ts",
+  "files": [
+    "index.ts",
+    "skills",
+    "rules",
+    "LICENSE",
+    "README.md"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "tavily",
+    "workflows",
+    "research",
+    "market-research",
+    "competitor-analysis",
+    "due-diligence",
+    "lead-generation",
+    "llm",
+    "ai"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tavily-ai/official-workflows",
+    "directory": ".opencode-plugin"
+  },
+  "homepage": "https://tavily.com",
+  "publishConfig": {
+    "access": "public"
+  },
+  "author": {
+    "name": "Tavily"
+  },
+  "engines": {
+    "opencode": "^1.18.29 || ^2.0.0"
+  },
+  "scripts": {
+    "build": "./build.sh",
+    "prepack": "./build.sh",
+    "check": "tsc --noEmit",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@opencode-ai/plugin": "^1.18.29",
+    "@opencode/plugin": "^2.0.23",
+    "@opencode/schema": "^2.0.23",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.0.0"
+  }
+}

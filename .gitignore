@@ -17,3 +17,8 @@ leads/
 lists/
 briefs/
 directories/
+
+# OpenCode plugin build output (copied by .opencode-plugin/build.sh)
+.opencode-plugin/node_modules/
+.opencode-plugin/skills/
+.opencode-plugin/LICENSE
