@@ -11,7 +11,7 @@
   "repository": "https://github.com/tavily-ai/official-workflows",
   "license": "MIT",
   "keywords": ["tavily", "workflows", "research", "market-research", "competitor-analysis", "due-diligence", "lead-generation", "meeting-prep", "literature-review"],
-  "skills": ["./skills/"],
+  "skills": "./skills/",
   "interface": {
     "displayName": "Tavily Workflows",
     "shortDescription": "Web research workflows",
