@@ -1,0 +1,5 @@
+{
+  "name": "tavily-workflows",
+  "version": "0.1.0",
+  "description": "End-to-end agentic workflows using Tavily: literature reviews, market reports, competitor analyses, diligence memos, qualified lead lists, and meeting briefs."
+}
