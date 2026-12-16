@@ -17,9 +17,11 @@ Produce a memo on one company in which every risk item is dated, sourced, and
 labelled as an allegation or a finding.
 
 Resolve the company and fill its record as `tavily-entity` describes. Search
-and extract as `tavily-search` describes. If either isn't installed, run
-`npx skills add tavily-ai/skills --skill <name>` and read its SKILL.md before
-continuing.
+and extract as `tavily-search` describes.
+
+If a required skill is missing, tell the user and ask before installing it.
+Only with approval, run `npx skills add tavily-ai/skills --skill <name>`
+and read its SKILL.md before continuing.
 
 ## Intake
 

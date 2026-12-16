@@ -18,9 +18,11 @@ meeting, in under five minutes of work. Every fact traces to a page the agent
 opened, and every suggested question points to the fact behind it.
 
 Identify the company and each attendee with `tavily-entity`, and search and
-extract as `tavily-search` describes. If either isn't installed, run
-`npx skills add tavily-ai/skills --skill <name>` and read its SKILL.md before
-continuing.
+extract as `tavily-search` describes.
+
+If a required skill is missing, tell the user and ask before installing it.
+Only with approval, run `npx skills add tavily-ai/skills --skill <name>`
+and read its SKILL.md before continuing.
 
 ## How it runs
 

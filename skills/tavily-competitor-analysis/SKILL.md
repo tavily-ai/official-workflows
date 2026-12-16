@@ -18,9 +18,13 @@ monitor that turns the next run into a list of changes with old and new values.
 
 Search and extract as `tavily-search` describes, and save the watched pages as
 extract monitors as `tavily-monitor` describes, including its stale-copy check
-and its rules for watched lines. If either isn't installed, run
-`npx skills add tavily-ai/skills --skill <name>` and read its SKILL.md before
-continuing. Read `references/reading-pages.md` before the first extract. It
+and its rules for watched lines.
+
+If a required skill is missing, tell the user and ask before installing it.
+Only with approval, run `npx skills add tavily-ai/skills --skill <name>`
+and read its SKILL.md before continuing.
+
+Read `references/reading-pages.md` before the first extract. It
 covers prices the page extract leaves out, choosing between two reads of a
 page, and products without a changelog.
 
