@@ -18,9 +18,11 @@ what it measures and the market definition behind it.
 
 Run the research as `tavily-research` describes, build the players table as
 `tavily-list` describes, and identify each player as `tavily-entity` does.
-Write the report in this skill's template. If any of them isn't installed,
-run `npx skills add tavily-ai/skills --skill <name>` and read its SKILL.md
-before continuing.
+Write the report in this skill's template.
+
+If a required skill is missing, tell the user and ask before installing it.
+Only with approval, run `npx skills add tavily-ai/skills --skill <name>`
+and read its SKILL.md before continuing.
 
 ## Intake
 

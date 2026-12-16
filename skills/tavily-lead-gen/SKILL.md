@@ -19,9 +19,13 @@ that shows it, and a fit grade from the rule below.
 
 Discover and deduplicate companies as `tavily-list` describes, identify each
 one as "Identify the entity first" in `tavily-entity` describes, and search
-and extract as `tavily-search` describes. If any isn't installed, run
-`npx skills add tavily-ai/skills --skill <name>` and read its SKILL.md before
-continuing. Discovery sources by signal, industry and region are in
+and extract as `tavily-search` describes.
+
+If a required skill is missing, tell the user and ask before installing it.
+Only with approval, run `npx skills add tavily-ai/skills --skill <name>`
+and read its SKILL.md before continuing.
+
+Discovery sources by signal, industry and region are in
 [references/sources.md](references/sources.md); read it before searching.
 
 ## Intake

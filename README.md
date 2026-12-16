@@ -29,6 +29,18 @@ claude plugin install tavily-workflows@tavily-plugins
 In Cowork, add the `tavily-ai/skills` marketplace under Customize, then install
 `tavily` and `tavily-workflows` from it.
 
+### Other platforms
+
+| Platform | Installation |
+|---|---|
+| Codex | Run `codex plugin marketplace add tavily-ai/official-workflows` and install `tavily-workflows` from `/plugins`. |
+| Antigravity | Run `agy plugin install tavily-ai/official-workflows`. |
+| Gemini CLI | Run `gemini extensions install https://github.com/tavily-ai/official-workflows`. |
+| Grok Build TUI | Clone this repository and run `grok --plugin-dir /absolute/path/to/official-workflows`. |
+| Cursor | Load the local checkout using its `.cursor-plugin/plugin.json` manifest. |
+| Grok Bot | Marketplace availability is pending. |
+| OpenCode | Once published, add `@tavily/opencode-workflows-plugin` and `@tavily/opencode-plugin` to `plugins` in v2 or `plugin` in v1.18.29+. |
+
 ### Other agents
 
 ```bash
@@ -41,6 +53,20 @@ Install one workflow:
 npx skills add tavily-ai/official-workflows --skill tavily-literature-review
 ```
 
-The workflows call Tavily through the `tvly` CLI or the Tavily MCP server. Sign in once
-with `tvly login`, or set `TAVILY_API_KEY`. Each one installs the `tavily-ai/skills` skill it depends on the first
-time it runs, if that skill is missing.
+## Setup and data use
+
+The workflows use the core [Tavily skills](https://github.com/tavily-ai/skills).
+If a skill or the CLI is missing, ask before installing it. The commands are
+`npx skills add tavily-ai/skills --skill <name>` and `npm install -g @tavily/cli`.
+These installs contact GitHub and npm.
+
+The CLI sends queries, names, URLs, request options and client/session identifiers
+to `https://api.tavily.com` or, for OAuth, `https://mcp.tavily.com/mcp`.
+An existing Tavily MCP connection can also use that MCP endpoint. These
+workflows do not bundle an MCP server. Search and extract support limited
+keyless use. For higher limits, map, crawl or research, run `tvly login` or set
+`TAVILY_API_KEY`. The OpenCode adapter forwards that variable to shell commands.
+
+Reports, notes, CSV files and monitor snapshots are saved in the working
+directory under `reviews/`, `reports/`, `intel/`, `monitors/`, `diligence/`,
+`leads/` and `briefs/`. Reruns can update reports and monitor snapshots.

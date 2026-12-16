@@ -16,9 +16,13 @@ allowed-tools: Bash(tvly *)
 Produce a literature review in which every paper listed was found with Tavily
 and opened before it was cited.
 
-Search and extract as `tavily-search` describes. If it isn't installed, run
-`npx skills add tavily-ai/skills --skill tavily-search` and read its SKILL.md
-before continuing. When the user wants web sources weighed alongside papers
+Search and extract as `tavily-search` describes.
+
+If a required skill is missing, tell the user and ask before installing it.
+Only with approval, run `npx skills add tavily-ai/skills --skill tavily-search`
+and read its SKILL.md before continuing.
+
+When the user wants web sources weighed alongside papers
 (market data, policy, news), hand that part to `tavily-research`.
 
 ## Intake
