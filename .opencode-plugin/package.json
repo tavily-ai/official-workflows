@@ -1,7 +1,7 @@
 {
   "name": "@tavily/opencode-workflows-plugin",
   "version": "0.1.0",
-  "description": "Tavily Workflows plugin for OpenCode — literature reviews, market reports, competitor analyses, diligence memos, qualified lead lists, and meeting briefs",
+  "description": "End-to-end agentic workflows using Tavily: literature reviews, market reports, competitor analyses, diligence memos, qualified lead lists, and meeting briefs.",
   "type": "module",
   "main": "index.ts",
   "files": [
@@ -35,7 +35,8 @@
     "access": "public"
   },
   "author": {
-    "name": "Tavily"
+    "name": "Tavily",
+    "email": "tavily-integrations@nebius.com"
   },
   "engines": {
     "opencode": "^1.18.29 || ^2.0.0"

@@ -26,9 +26,9 @@ Add the plugin to your `opencode.json`. The configuration key differs between ve
 }
 ```
 
-OpenCode installs the package automatically on next launch
+OpenCode installs the package automatically on next launch.
 
-The workflows build on the core Tavily skills. Add [`@tavily/opencode-plugin`](https://www.npmjs.com/package/@tavily/opencode-plugin) to the same array to get them. Without it, each workflow installs the skill it depends on the first time it runs.
+The workflows build on the core Tavily skills. Add [`@tavily/opencode-plugin`](https://www.npmjs.com/package/@tavily/opencode-plugin) to the same array to get them. Without it, install the required core skills before invoking a workflow.
 
 ### Install the Tavily CLI
 
@@ -72,7 +72,7 @@ It also tells the agent to pass `--client-name opencode` to `tvly` commands for 
 
 ## Development
 
-The plugin lives in the `.opencode-plugin/` folder of [tavily-ai/official-workflows](https://github.com/tavily-ai/official-workflows). `./build.sh` copies the repo's skills into the package, and `npm pack` runs it automatically. Publishing a release of the repo publishes the package to npm at the release version.
+The plugin lives in the `.opencode-plugin/` folder of [tavily-ai/official-workflows](https://github.com/tavily-ai/official-workflows). `./build.sh` copies the repo's skills into the package, and `npm pack` runs it automatically. Publishing a non-prerelease `opencode-v<version>` release from a commit on `main` publishes the matching package version through npm trusted publishing. Other release tags are ignored. Manual workflow runs are allowed on `main` only and perform validation and a publish dry-run. An npm organization member must bootstrap the first version and configure the trusted publisher before automated publishing can work.
 
 ```bash
 cd .opencode-plugin
